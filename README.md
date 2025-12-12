@@ -1,16 +1,18 @@
 Класс BinarySearchTree:
 
-  insert(key, value) - вставка элемента
+insert(key, value) - вставка элемента
 
-  search(key) - поиск элемента
+search(key) - поиск элемента
 
-  delete(key) - удаление элемента
+delete(key) - удаление элемента
 
-  height() - высота дерева
+height() - высота дерева
 
-  is_balanced() - проверка сбалансированности
+is_balanced() - проверка сбалансированности
+
 
 пример использования:
+
 bst = BinarySearchTree()
 print(bst.insert(50, "Root"))
 print(bst.insert(30, "Left1"))
@@ -26,9 +28,9 @@ print(bst.delete(30))
 print(bst.search(30))
 
 
-
 На основе:
 "
+
 Реализовать основные операции бинарного дерева поиска (BST)
 
 Класс TreeNode для узла дерева
